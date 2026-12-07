@@ -2,12 +2,17 @@
 
 Scaffold for a project demo page published at `https://radomir.dev/<repo>/` on GitHub Pages.
 
+The template's own gallery is published at <https://radomir.dev/demo-template/>. `src/samples/`
+holds the three sample pages behind it — a component playground, a dashboard and a documentation
+page — so a new demo can start from the shape closest to its own.
+
 ## Start a new demo
 
 1. `gh repo create radomir-dev/<name> --template radomir-dev/demo-template --public --clone`
 2. `npm install`
 3. Set `name` in `package.json` to the repo name, and the `<title>`/description in `index.html`.
-4. Replace `src/App.tsx` with the project's own demo.
+4. Replace `src/App.tsx` with the project's own demo and delete `src/samples/`; keep `src/site/`
+   (app bar octocat, watermarks) as it is.
 5. In the repo settings, set Pages to deploy from the `gh-pages` branch.
 
 The base path, canonical URL, repository link and version are derived at build time — from
