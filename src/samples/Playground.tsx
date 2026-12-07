@@ -93,7 +93,6 @@ export function Playground() {
                 borderRadius: `${radius}px`,
                 background: 'linear-gradient(135deg, #90caf9, #f48fb1)',
                 boxShadow: `0 ${elevation}px ${elevation * 2}px rgb(0 0 0 / 45%)`,
-                transition: 'all 120ms ease-out',
               }}
             />
           </Box>
